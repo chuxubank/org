@@ -1,4 +1,4 @@
-#+TITLE: Android 开发
+#+TITLE: AI 产品移动端 / Kotlin Multiplatform
 #+AUTHOR: 褚 旭
 #+email: chuxubank@gmail.com
 #+LANGUAGE: zh-CN
@@ -10,14 +10,18 @@
 #+LINKEDIN: chuxubank
 #+PHOTO: photo.jpg
 
+* 简介
+7 年 Android 与 Kotlin Multiplatform 经验，目前用 Compose Multiplatform 做 Android / iOS 的 AI 陪伴产品。
+寻找 AI 产品移动端或 KMP 岗位，工作地为上海或远程。
+
 * 职业技能
 :PROPERTIES:
 :CV_ENV:   cvskills
 :END:
-- 移动端开发 :: Android(Kotlin, Jetpack Compose); KMP; iOS(Swift, SwiftUI)
+- 移动端开发 :: Android(Kotlin, Jetpack Compose); Kotlin Multiplatform / Compose Multiplatform; iOS(Swift, SwiftUI)
 - 性能与稳定性 :: App Startup, Perfetto, Android Studio Profiler, Logcat, systrace
 - 编程语言 :: Kotlin(Coroutine, Flow), Java(RxJava), Swift; C/C++(JNI), Rust; Python, Bash, Ruby; SQL
-- 架构与工程化 :: MVVM/MVI, Clean Architecture, DI(Hilt/Dagger2/Koin), CI/CD(Concourse, Jenkins, Fastlane), Docker, Ansible
+- 架构与工程化 :: MVVM/MVI, Clean Architecture, DI(Hilt/Dagger2/Koin), CI/CD(Concourse, Jenkins, GitHub Actions, Fastlane), Docker, Ansible
 - 网络通讯 :: Retrofit2, OpenAPI Codegen, Ktor(kRPC), GraphQL, MQTT, Streaming(SSE / WebSocket)
 - 工具 :: Git, Emacs(Org-mode, \LaTeX), Vim, AI Agent(CLI Agent, MCP / ACP / Skills)
 - 语言 :: 英语 CET-6(可进行技术阅读与工作交流), 普通话(二级乙等)
@@ -27,33 +31,44 @@
 :CV_ENV:   cventries
 :END:
 
+** 移动端工程师（Kotlin Multiplatform）
+:PROPERTIES:
+:CV_ENV:   cventry
+:FROM:     Mar 2026
+:TO:       至今
+:LOCATION: 中国，上海
+:EMPLOYER: 无限星（上海阿培伦网络科技有限公司）
+:END:
+# 只确认入职月份为 2026 年 3 月。Mar 2026 只表示月份，不是具体入职日。
+- 用 Compose Multiplatform 做 AI 陪伴产品的 Android 与 iOS 客户端，包括角色手账、生日卡、带二维码的分享卡，以及未成年保护与实名准入。
+- 做剧场 UGC 的审核和编辑，复用创建/编辑表单，并同步评论可见性、隐私状态与列表数据，处理编辑和归档时的冲突。
+- 为 Compose Multiplatform 建立共享的图片与动图接入：统一入口、包内 SVG 有界解码，以及后续帧解码失败时的降级。
+- 编写 agent skills 与 rules，并基于 OpenSpec 建立从规格到实现的研发流程，用 Claude Code 和 opencode 落地。
+- 补充 worktree 与 LFS 工具，包含 Android worktree 的资源复制检查。
+
 ** Android 工程师
 :PROPERTIES:
 :CV_ENV:   cventry
 :FROM:     <2022-01-05 Wed>
-:TO:       至今
+:TO:       Feb 2026
 :LOCATION: 中国，上海
 :EMPLOYER: 亚萨合莱（中国）投资有限公司上海分公司
 :END:
-- *负责维护与演进 Yale Home 国内外 Android 客户端* ：
-  面向高 MAU、跨区域用户的生产级应用，
+# 只确认离职月份为 2026 年 2 月。Feb 2026 只表示月份，不是具体离职日。
+- *Yale Home 客户端* ：
+  维护并迭代国内与海外 Android 应用，
   支持智能门锁、开窗器等 IoT 设备的绑定、配置、蓝牙(BLE)控制、远程控制与 OTA 升级；
-  参与跨团队技术研讨与方案评审，保障功能在复杂设备环境下的稳定性与可扩展性。
-- *推动核心模块与工程体系向新技术栈迁移* ：
-  在保证线上稳定的前提下，主导多个关键模块与工程基础设施的技术升级；
-  将设备扫码模块从 Camera2 迁移至 CameraX，解决多机型对焦与兼容性问题，实现指定区域扫码，提升识别成功率与用户体验；
-  同时推动依赖注入与测试体系升级，完成 Dagger → Hilt、JUnit4 → JUnit5 的迁移，
-  引入并发测试执行，显著缩短 CI 测试耗时并降低工程维护成本。
-- *在工程实践中引入 AI 辅助开发方式，并推动技术交流与能力建设* ：
-  熟练使用 AI 辅助开发工具（CLI Agent, Cursor），
-  在项目中结合 MCP / ACP 等协议进行工程实践，用于代码生成、重构、调试、测试与代码评审，提升整体研发效率；
-  同时在团队内部多次进行技术分享与经验沉淀，线下参与 Google I/O 等开发者大会，
-  并完成 MongoDB 等相关技术培训，持续跟进平台与基础设施技术演进。
-- *负责 Concourse CI 的重构与性能优化* ：
-  通过参数化、模板化与构建参数调优重构 CI 流水线，
-  基于 Concourse Task 实现子模块的可复用打包与发布能力，
-  发现 Concourse 官网缓存实例错误，引入 Task 缓存机制，在构建资源缩减的情况下实现约 2× 的构建性能提升；
-  参与 App 从打包、测试到上架的完整发布流程，并基于崩溃率等指标决定发布节奏。
+  参与跨团队技术讨论。
+- *扫码与基础设施迁移* ：
+  将设备扫码从 Camera2 迁到 CameraX，处理多机型对焦与兼容性，并支持指定区域扫码；
+  完成 Dagger → Hilt、JUnit4 → JUnit5 的迁移，测试改为并行执行，缩短 CI 测试时间。
+- *AI 辅助与技术交流* ：
+  在项目中使用 CLI Agent、Cursor 和 MCP / ACP，用于代码生成、重构、调试、测试与评审；
+  做过内部技术分享，参加 Google I/O，并完成 MongoDB 相关培训。
+- *Concourse CI* ：
+  用参数化、模板化和可复用 Task 重构流水线，
+  修正官网缓存示例的问题并加上 Task 级缓存，在构建资源减少时构建性能约 2×；
+  参与从打包、测试到上架的发布过程。
 
 ** Android 开发工程师
 :PROPERTIES:
@@ -109,16 +124,16 @@
 :PROPERTIES:
 :CV_ENV:   cventry
 :FROM:     <2023-01-05 Thu>
-:TO:       至今
+:TO:       Feb 2026
 :END:
-- *主导多 flavor 工程架构治理*: 通过组件化、模块化与自定义 build-logic ，将多个 flavor 收敛至统一代码库，减少组件的重复配置代码，
-  支持按 flavor 注入不同依赖与构建配置，显著缩减各个品牌安装包大小，降低代码维护复杂度并提升构建一致性。
-- *参与 Design System 实现*: 根据 UI 组件图设计组件化的 Compose UI ，优化参数，确保覆盖各种变体，提高代码复用率。
-- *推动本地构建提速*: 通过模块化和 gradle-profiler 跑 benchmark ，分析 build-scan 结果，筛选影响构件速度的库并完成迁移，显著提升构件速度，增加开发效率。
-- *重构 BI 与埋点体系以适配 Compose 架构*: 实现页面 PV 等数据的极简化采集，通过异步上报，降低业务代码侵入性并提高性能。
-- *优化应用启动流程与初始化依赖结构*: 统一管理启动依赖，优化应用启动速度，梳理并解决历史遗留的初始化耦合问题；通过 UML 在代码库内沉淀启动流程文档及依赖图。
-- *提升应用安全性及合规*: 针对本地数据库敏感字段进行加密处理，对于关键数据存入 KeyStore 中。
-- *对线上稳定性负责*: 持续排查并解决崩溃、ANR 与内存泄露问题，结合日志、监控与问题复现手段定位复杂线上问题，并通过代码与架构层面的优化降低问题复发率。
+# 项目结束月份与亚萨合莱离职月份相同，为 2026 年 2 月，没有确认到具体日期。
+- 用模块化、组件化和自定义 build-logic 把多个 flavor 收到同一代码库，按 flavor 注入依赖与构建配置，减少重复的组件配置。
+- 按设计稿实现 Compose 组件，用参数覆盖不同变体。
+- 用 gradle-profiler 做 benchmark，结合 build-scan 找出拖慢构建的依赖并完成迁移。
+- 将页面 PV 改为适配 Compose 的采集和异步上报，减少埋点对业务代码的侵入。
+- 整理启动依赖，解开历史初始化耦合，并用 UML 在代码库里留下启动流程和依赖图。
+- 加密本地数据库中的敏感字段，关键数据放入 Keystore。
+- 排查崩溃、ANR 和内存泄漏，用日志、监控和复现定位问题。
 
 ** Yale China / Gateman China / 盼盼安全门 App
 :PROPERTIES:
@@ -126,38 +141,20 @@
 :FROM:     <2022-01-05 Wed>
 :TO:       <2023-01-05 Thu>
 :END:
-- *在用户核心路径中主导 Jetpack Compose 重构*: 设计可复用的状态驱动 UI 架构；自定义并封装视频播放与扫码组件，与 Compose 深度整合。
-  在 All-Hands Meeting 上向全球团队进行技术与产品展示。
-- *负责集成国内厂商推送框架* ，对接 Server 测试，协助上架国内各大应用市场。
-- *负责集成 BI 框架，异常及 ANR 上报 SDK* ，利用动态代理和注解设计并实现埋点方法，协助 PO 进行用户行为分析。
+- 在用户核心路径用 Jetpack Compose 重构界面，做成可复用的状态驱动 UI，并把自定义视频播放和扫码组件接进 Compose。
+  在 All-Hands Meeting 向全球团队做过介绍。
+- 接入国内厂商推送，对接服务端测试，协助上架国内应用市场。
+- 接入 BI 与崩溃、ANR 上报 SDK，用动态代理和注解实现埋点，协助产品做用户行为分析。
 
-** Cat Emacs （AI 增强型开发者生产力平台）
+** Cat Emacs
 :PROPERTIES:
 :CV_ENV:   cventry
 :FROM:     <2021-07-06 Tue>
 :TO:       至今
 :END:
-- *构建并长期维护一套以 Emacs 为核心的工程化开发平台* ，
-  面向 Android，后端，算法等多语言项目，
-  解决复杂工程下的效率、上下文切换与环境一致性问题。
-- *将 AI 辅助开发能力系统性引入真实工程流程* ，
-  深度整合 GitHub Copilot / Codeium / Aider ，
-  通过 ACP 操控 Codex, Claude Code 等 CLI 工具，
-  在代码生成、重构、调试与测试等场景中实践 Agentic Coding，
-  提升复杂任务处理效率与工程吞吐能力。
-- *设计并实现 AI 驱动的 Git 工作流* ：
-  基于代码变更自动生成符合 Conventional Commits 规范的提交信息，
-  降低代码审查成本并提升协作质量。
-- *采用高性能 lsp-proxy 架构* ：
-  解决大型项目中传统 LSP 客户端的响应与性能瓶颈，
-  实现稳定、低延迟的智能补全体验。
-- *提供 Docker 化开发环境* ：
-  封装图形化 Emacs 及其复杂依赖，
-  实现 macOS / Linux / Windows (WSLg) 下的一致、可复现开发体验。
-- *自研多款开发效率工具与 Emacs 插件* ，
-  包括算法题自动化知识沉淀（LeetCode → Org-roam）、
-  Android Jetpack Compose 预览增强、PDF 处理及标记、
-  以及研发任务与 Git / Jira 的自动化集成。
+- 长期维护以 Emacs 为核心的开发环境，供 Android、后端和算法项目使用，并用 Docker 在 macOS / Linux / Windows (WSLg) 上复现同一套图形界面。
+- 接入 GitHub Copilot / Codeium / Aider，通过 ACP 使用 Codex 与 Claude Code；按代码变更生成 Conventional Commits 说明，并用 lsp-proxy 接入大型项目的语言服务。
+- 自写 LeetCode → Org-roam 的题目沉淀、PDF 标记，以及任务与 Git / Jira 的集成。Compose 预览 CLI 见开源 compose-preview。
 
 ** 机器人终端系统二次开发
 :PROPERTIES:
@@ -181,3 +178,33 @@
   在局域网环境下通过 UDP 广播/组播实现模块与设备的自动发现与上线识别，
   结合超时与重试策略处理网络抖动与设备上下线，
   降低模块间配置依赖并提升系统可用性。
+
+* 开源
+:PROPERTIES:
+:CV_ENV:   cventries
+:END:
+
+** 用 Compose、SwiftUI 和 Rust 做的 Kotlin Multiplatform 客户端
+:PROPERTIES:
+:CV_ENV:   cventry
+:EMPLOYER: https://github.com/AsahiArt/Luvia
+:FROM:
+:TO:
+:END:
+# FROM 与 TO 留空，导出时日期为空。缺少 FROM 会让 ox-awesomecv 报错。
+
+** AI agent console 贡献
+:PROPERTIES:
+:CV_ENV:   cventry
+:EMPLOYER: https://github.com/RizRiyz/luvus
+:FROM:
+:TO:
+:END:
+
+** Compose 预览命令行工具及相关 agent skill
+:PROPERTIES:
+:CV_ENV:   cventry
+:EMPLOYER: https://github.com/cat-emacs/compose-preview
+:FROM:
+:TO:
+:END:
