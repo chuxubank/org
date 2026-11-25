@@ -1,12 +1,13 @@
 #+TITLE: Life
 #+startup: overview
 * TODO Eat fruit
-SCHEDULED: <2026-09-27 Sun 20:10 .+2d>
+SCHEDULED: <2026-11-26 Thu 20:10 .+2d>
 :PROPERTIES:
 :STYLE: habit
-:LAST_REPEAT: [2026-09-25 Fri 23:46]
+:LAST_REPEAT: [2026-11-24 Tue 23:59]
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-24 Tue 23:59]
 - State "DONE"       from "TODO"       [2026-09-25 Fri 23:46]
 - State "DONE"       from "TODO"       [2026-06-08 Mon 22:05]
 - State "DONE"       from "TODO"       [2026-06-01 Mon 21:44]
@@ -300,12 +301,13 @@ SCHEDULED: <2026-10-31 Sat 20:00 .+6d/9d>
 - State "DONE"       from "TODO"       [2020-07-03 Fri 08:31]
 :END:
 * TODO Haircut
-SCHEDULED: <2026-09-26 Sat .+2m>
+SCHEDULED: <2026-12-26 Sat .+2m>
 :PROPERTIES:
-:LAST_REPEAT: [2026-07-26 Sun 23:57]
+:LAST_REPEAT: [2026-10-26 Mon 20:00]
 :STYLE: habit
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-10-26 Mon 20:00]
 - State "DONE"       from "TODO"       [2026-07-26 Sun 23:57]
 - State "DONE"       from "TODO"       [2026-05-31 Sun 23:59]
 - State "DONE"       from "TODO"       [2026-03-20 Fri 16:24]
@@ -679,12 +681,13 @@ http://xhslink.com/o/1D0XTU0JvTB
 ** 登山跑 100
 
 * TODO Shave
-SCHEDULED: <2026-10-31 Sat 07:15 .+4d/6d>
+SCHEDULED: <2026-11-28 Sat 07:15 .+4d/6d>
 :PROPERTIES:
 :STYLE: habit
-:LAST_REPEAT: [2026-10-27 Tue 23:59]
+:LAST_REPEAT: [2026-11-24 Tue 23:59]
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-24 Tue 23:59]
 - State "DONE"       from "TODO"       [2026-10-27 Tue 23:59]
 - State "DONE"       from "TODO"       [2026-09-27 Sun 14:57]
 - State "DONE"       from "TODO"       [2026-09-20 Sun 12:30]
@@ -1212,12 +1215,13 @@ SCHEDULED: <2026-11-16 Mon .+2m>
 - State "DONE"       from "TODO"       [2022-01-26 Wed 10:03]
 :END:
 * TODO Scalp massage
-SCHEDULED: <2026-09-26 Sat 22:00 .+1d>
+SCHEDULED: <2026-11-25 Wed 22:00 .+1d>
 :PROPERTIES:
 :STYLE: habit
-:LAST_REPEAT: [2026-09-25 Fri 23:47]
+:LAST_REPEAT: [2026-11-24 Tue 23:59]
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-24 Tue 23:59]
 - State "DONE"       from "TODO"       [2026-09-25 Fri 23:47]
 - State "DONE"       from "TODO"       [2026-06-29 Mon 22:43]
 - State "DONE"       from "TODO"       [2026-06-08 Mon 22:47]
@@ -1277,12 +1281,14 @@ SCHEDULED: <2026-11-08 Sun .+2w>
 - State "DONE"       from "TODO"       [2024-07-15 Mon 16:42]
 :END:
 * TODO Drink water
-SCHEDULED: <2026-10-30 Fri 14:30 .+2d>
+SCHEDULED: <2026-11-27 Fri 14:30 .+2d>
 :PROPERTIES:
 :STYLE: habit
-:LAST_REPEAT: [2026-10-28 Wed 18:48]
+:LAST_REPEAT: [2026-11-25 Wed 13:37]
 :END:
 :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-25 Wed 13:37]
+- State "DONE"       from "TODO"       [2026-11-24 Tue 23:59]
 - State "DONE"       from "TODO"       [2026-10-28 Wed 18:48]
 - State "DONE"       from "TODO"       [2026-10-25 Sun 15:39]
 - State "DONE"       from "TODO"       [2026-09-27 Sun 14:57]
