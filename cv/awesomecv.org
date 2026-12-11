@@ -10,7 +10,7 @@
 
 * Export :noexport:
 :PROPERTIES:
-:EXPORT_TITLE: Android Developer
+:EXPORT_TITLE: Android / Kotlin Multiplatform Engineer
 :END:
 #+include: cv.org
 #+begin_src elisp :results file link :file "awesomecv.pdf" :exports none
@@ -23,7 +23,7 @@
 
 * Export Chinese :noexport:
 :PROPERTIES:
-:EXPORT_TITLE: Android 开发
+:EXPORT_TITLE: AI 产品移动端 / Kotlin Multiplatform
 :END:
 #+include: cv-cn.org
 #+include: education-cn.org
